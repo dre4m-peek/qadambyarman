@@ -1,0 +1,124 @@
+{
+  "universities": {
+    "astana-it-university": {
+      "hasDormitory": null,
+      "dormitorySource": null,
+      "hasMilitaryDepartment": true,
+      "militarySource": "https://astanait.edu.kz/military-department/"
+    },
+    "iitu": {
+      "hasDormitory": null,
+      "dormitorySource": null,
+      "hasMilitaryDepartment": true,
+      "militarySource": "https://iitu.edu.kz/en/for-students/military-department/"
+    },
+    "kbtu": {
+      "hasDormitory": true,
+      "dormitorySource": "https://www.nur.kz/society/2052535-kbtu-otkryl-studencheskoe-obschezhitie-pochti-na-tysyachu-chelovek-i-sportkompleks/",
+      "hasMilitaryDepartment": null,
+      "militarySource": null
+    },
+    "sdu-university": {
+      "hasDormitory": true,
+      "dormitorySource": "https://sdu.edu.kz/accomodation/",
+      "hasMilitaryDepartment": null,
+      "militarySource": null
+    },
+    "satbayev-university": {
+      "hasDormitory": null,
+      "dormitorySource": null,
+      "hasMilitaryDepartment": true,
+      "militarySource": "https://satbayev.university/en/institutes/military"
+    },
+    "nazarbayev-university": {
+      "hasDormitory": true,
+      "dormitorySource": "https://old.nu.edu.kz/campus/student-life/student-housing",
+      "hasMilitaryDepartment": null,
+      "militarySource": null
+    },
+    "al-farabi-kaznu": {
+      "hasDormitory": true,
+      "dormitorySource": "https://www.gov.kz/memleket/entities/sci/press/news/details/672656?lang=ru",
+      "hasMilitaryDepartment": null,
+      "militarySource": null
+    },
+    "enu": {
+      "hasDormitory": true,
+      "dormitorySource": "https://www.gov.kz/memleket/entities/sci/press/news/details/914030?lang=ru",
+      "hasMilitaryDepartment": true,
+      "militarySource": "https://enu.kz/en/page/university/management-and-structure/military-department"
+    },
+    "dku": {
+      "hasDormitory": null,
+      "dormitorySource": null,
+      "hasMilitaryDepartment": null,
+      "militarySource": null
+    },
+    "alt-university": {
+      "hasDormitory": true,
+      "dormitorySource": "https://alt.edu.kz/en/news/alt-university-reopens-renovated-student-residence-hall-and-crisis-support-center-for-almaty-students/",
+      "hasMilitaryDepartment": true,
+      "militarySource": "https://alt.edu.kz/en/institutes/institute-of-military-affairs"
+    },
+    "kimep-university": {
+      "hasDormitory": true,
+      "dormitorySource": "https://www.kimep.kz/current-students/en/student-affairs/housing/",
+      "hasMilitaryDepartment": null,
+      "militarySource": null
+    },
+    "narxoz-university": {
+      "hasDormitory": null,
+      "dormitorySource": null,
+      "hasMilitaryDepartment": null,
+      "militarySource": null
+    },
+    "maqsut-narikbayev-university": {
+      "hasDormitory": true,
+      "dormitorySource": "https://mnu.kz/en/students-house/",
+      "hasMilitaryDepartment": true,
+      "militarySource": "https://kazguu.kz/en/postupayushhim/voennaya-kafedra/"
+    },
+    "abai-kaznpu": {
+      "hasDormitory": true,
+      "dormitorySource": "https://bes.media/news/tri-obschezhitiya-universiteta-imeni-abaya-planiruyut-snesti-esche-chetyre-zdaniya-nuzhdayutsya-v-rekonstruktsii/",
+      "hasMilitaryDepartment": null,
+      "militarySource": null
+    },
+    "asfendiyarov-kaznmu": {
+      "hasDormitory": true,
+      "dormitorySource": "https://www.nur.kz/society/2116119-dlya-studentov-kaznmu-stroyat-eshche-2-komfortabelnyh-obshchezhitiya/",
+      "hasMilitaryDepartment": true,
+      "militarySource": "https://publichealth.kaznmu.kz/en/%d0%bf%d1%80%d0%b8%d0%b5%d0%bc-%d0%b4%d0%be%d0%ba%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d0%be%d0%b2-%d0%bd%d0%b0-%d0%b2%d0%be%d0%b5%d0%bd%d0%bd%d1%83%d1%8e-%d0%ba%d0%b0%d1%84%d0%b5%d0%b4%d1%80%d1%83/"
+    },
+    "karaganda-buketov-university": {
+      "hasDormitory": true,
+      "dormitorySource": "https://buketov.edu.kz/en/page/student-houses",
+      "hasMilitaryDepartment": null,
+      "militarySource": null
+    },
+    "auezov-south-kazakhstan-university": {
+      "hasDormitory": null,
+      "dormitorySource": null,
+      "hasMilitaryDepartment": true,
+      "militarySource": "https://kazpravda.kz/n/vypusknikov-voennoy-kafedry-priglashayut-na-sluzhbu/"
+    },
+    "yassawi-university": {
+      "hasDormitory": null,
+      "dormitorySource": null,
+      "hasMilitaryDepartment": null,
+      "militarySource": null
+    },
+    "toraighyrov-university": {
+      "hasDormitory": null,
+      "dormitorySource": null,
+      "hasMilitaryDepartment": null,
+      "militarySource": null
+    },
+    "astana-medical-university": {
+      "hasDormitory": true,
+      "dormitorySource": "https://www.zakon.kz/press-relizy/6446710-chetyre-studencheskikh-obshchezhitiya-peredany-na-blago-obuchayushchikhsya.html",
+      "hasMilitaryDepartment": null,
+      "militarySource": null
+    }
+  }
+}

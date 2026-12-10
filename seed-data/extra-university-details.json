@@ -1,0 +1,114 @@
+{
+  "universities": {
+    "kimep-university": {
+      "gisUrl": "https://2gis.kz/almaty/search/KIMEP%20University",
+      "studyYearsKk": "Бакалавриат — әдетте 4 жыл",
+      "studyYearsRu": "Бакалавриат — обычно 4 года",
+      "tuitionMin": 4900000,
+      "tuitionMax": 5900000,
+      "tuitionYear": 2026,
+      "tuitionSource": "https://bes.media/amp/skolko-stoit-vysshee-obrazovanie-v-kazahstane/",
+      "tuitionNoteKk": "Баға кредит құнынан есептелген (1 кредит — 163 230 ₸)",
+      "tuitionNoteRu": "Цена рассчитана по стоимости кредита (1 кредит — 163 230 ₸)"
+    },
+    "narxoz-university": {
+      "gisUrl": "https://2gis.kz/almaty/search/Narxoz%20University",
+      "studyYearsKk": "Бакалавриат — әдетте 4 жыл",
+      "studyYearsRu": "Бакалавриат — обычно 4 года",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": "https://www.inform.kz/ru/skolko-stoit-obuchenie-v-populyarnih-vuzah-kazahstana-v-2026-godu-da7631cd",
+      "tuitionNoteKk": "Дереккөздерде баға әртүрлі (шамамен 1,4–3,7 млн ₸): университет сайтынан тексеріңіз",
+      "tuitionNoteRu": "В источниках цены расходятся (примерно 1,4–3,7 млн ₸): проверьте на сайте вуза"
+    },
+    "maqsut-narikbayev-university": {
+      "gisUrl": "https://2gis.kz/astana/search/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%20%D0%9A%D0%B0%D0%B7%D0%93%D0%AE%D0%A3",
+      "studyYearsKk": "Бакалавриат — әдетте 4 жыл",
+      "studyYearsRu": "Бакалавриат — обычно 4 года",
+      "tuitionMin": 3300000,
+      "tuitionMax": 3900000,
+      "tuitionYear": 2026,
+      "tuitionSource": "https://www.inform.kz/ru/skolko-stoit-obuchenie-v-populyarnih-vuzah-kazahstana-v-2026-godu-da7631cd",
+      "tuitionNoteKk": "Кредит құнынан есептелген (55–65 мың ₸ × 60 кредит), бағдарламаға байланысты",
+      "tuitionNoteRu": "Рассчитано по стоимости кредита (55–65 тыс. ₸ × 60 кредитов), зависит от программы"
+    },
+    "abai-kaznpu": {
+      "gisUrl": "https://2gis.kz/almaty/search/%D0%9A%D0%B0%D0%B7%D0%9D%D0%9F%D0%A3%20%D0%B8%D0%BC.%20%D0%90%D0%B1%D0%B0%D1%8F",
+      "studyYearsKk": "Бакалавриат — әдетте 4 жыл",
+      "studyYearsRu": "Бакалавриат — обычно 4 года",
+      "tuitionMin": 990000,
+      "tuitionMax": 1250000,
+      "tuitionYear": 2026,
+      "tuitionSource": "https://www.inform.kz/ru/skolko-stoit-obuchenie-v-populyarnih-vuzah-kazahstana-v-2026-godu-da7631cd",
+      "tuitionNoteKk": "Педагогикалық бағдарламалардың көбі — 990 мың ₸",
+      "tuitionNoteRu": "Большинство педагогических программ — 990 тыс. ₸"
+    },
+    "asfendiyarov-kaznmu": {
+      "gisUrl": "https://2gis.kz/almaty/search/%D0%9A%D0%B0%D0%B7%D0%9D%D0%9C%D0%A3%20%D0%B8%D0%BC.%20%D0%90%D1%81%D1%84%D0%B5%D0%BD%D0%B4%D0%B8%D1%8F%D1%80%D0%BE%D0%B2%D0%B0",
+      "studyYearsKk": "Бакалавриат — әдетте 4 жыл (медицинада ұзағырақ)",
+      "studyYearsRu": "Бакалавриат — обычно 4 года (в медицине дольше)",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": "https://www.inform.kz/ru/skolko-stoit-obuchenie-v-populyarnih-vuzah-kazahstana-v-2026-godu-da7631cd",
+      "tuitionNoteKk": "Дереккөздерде төменгі баға әртүрлі (550–600 мың ₸ бастап 2,1 млн ₸ дейін): университет сайтынан тексеріңіз",
+      "tuitionNoteRu": "В источниках нижняя цена расходится (от 550–600 тыс. до 2,1 млн ₸): проверьте на сайте вуза"
+    },
+    "karaganda-buketov-university": {
+      "gisUrl": "https://2gis.kz/karaganda/search/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%20%D0%B8%D0%BC.%20%D0%91%D1%83%D0%BA%D0%B5%D1%82%D0%BE%D0%B2%D0%B0",
+      "studyYearsKk": "Бакалавриат — әдетте 4 жыл",
+      "studyYearsRu": "Бакалавриат — обычно 4 года",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": null,
+      "tuitionNoteRu": null
+    },
+    "auezov-south-kazakhstan-university": {
+      "gisUrl": "https://2gis.kz/shymkent/search/%D0%AE%D0%B6%D0%BD%D0%BE-%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%20%D0%B8%D0%BC.%20%D0%90%D1%83%D1%8D%D0%B7%D0%BE%D0%B2%D0%B0",
+      "studyYearsKk": "Бакалавриат — әдетте 4 жыл",
+      "studyYearsRu": "Бакалавриат — обычно 4 года",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": null,
+      "tuitionNoteRu": null
+    },
+    "yassawi-university": {
+      "gisUrl": "https://2gis.kz/turkestan/search/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%20%D0%90%D1%85%D0%BC%D0%B5%D0%B4%D0%B0%20%D0%AF%D1%81%D0%B0%D0%B2%D0%B8",
+      "studyYearsKk": "Бакалавриат — әдетте 4 жыл (медицинада ұзағырақ)",
+      "studyYearsRu": "Бакалавриат — обычно 4 года (в медицине дольше)",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": null,
+      "tuitionNoteRu": null
+    },
+    "toraighyrov-university": {
+      "gisUrl": "https://2gis.kz/pavlodar/search/%D0%A2%D0%BE%D1%80%D0%B0%D0%B9%D0%B3%D1%8B%D1%80%D0%BE%D0%B2%20%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82",
+      "studyYearsKk": "Бакалавриат — әдетте 4 жыл",
+      "studyYearsRu": "Бакалавриат — обычно 4 года",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": null,
+      "tuitionNoteRu": null
+    },
+    "astana-medical-university": {
+      "gisUrl": "https://2gis.kz/astana/search/%D0%9C%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%20%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0",
+      "studyYearsKk": "Бакалавриат — әдетте 4 жыл (медицинада ұзағырақ)",
+      "studyYearsRu": "Бакалавриат — обычно 4 года (в медицине дольше)",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": null,
+      "tuitionNoteRu": null
+    }
+  }
+}

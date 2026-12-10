@@ -1,0 +1,180 @@
+{
+  "colleges": {
+    "almaty-polytechnic-college": {
+      "gisUrl": "https://2gis.kz/almaty/search/Almaty%20Polytechnic%20College",
+      "studyYearsKk": "9-сыныптан кейін — 2 жыл 10 ай немесе 3 жыл 10 ай (мамандыққа байланысты)",
+      "studyYearsRu": "После 9 класса — 2 г. 10 мес. или 3 г. 10 мес. (зависит от специальности)",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": "Баға табылмады: колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена не найдена: уточните на сайте колледжа"
+    },
+    "almaty-innovative-technical-college": {
+      "gisUrl": "https://2gis.kz/almaty/search/%D0%98%D0%BD%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6",
+      "studyYearsKk": "Оқу мерзімі мамандыққа және қай сыныптан кейін түсетініңізге (9 немесе 11) байланысты",
+      "studyYearsRu": "Срок зависит от специальности и от того, после какого класса вы поступаете (9 или 11)",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": "Баға табылмады: колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена не найдена: уточните на сайте колледжа"
+    },
+    "narxoz-economic-college": {
+      "gisUrl": "https://2gis.kz/almaty/search/%D0%AD%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6%20%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%D0%B0%20%D0%9D%D0%B0%D1%80%D1%85%D0%BE%D0%B7",
+      "studyYearsKk": "9-сыныптан кейін — 2 жыл 10 ай, 11-сыныптан кейін — 1 жыл 10 ай",
+      "studyYearsRu": "После 9 класса — 2 года 10 месяцев, после 11 класса — 1 год 10 месяцев",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": "Баға табылмады: колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена не найдена: уточните на сайте колледжа"
+    },
+    "astana-polytechnic-college": {
+      "gisUrl": "https://2gis.kz/astana/search/Astana%20Polytechnic",
+      "studyYearsKk": "Каталог деректері бойынша: 9-сыныптан кейін — 2 жыл 10 ай, 11-сыныптан кейін — 1 жыл 10 ай (кейбір мамандықтар үшін)",
+      "studyYearsRu": "По данным каталога: на базе 9 класса — 2 г. 10 мес., на базе 11 класса — 1 г. 10 мес. (для части специальностей)",
+      "tuitionMin": 370000,
+      "tuitionMax": 370000,
+      "tuitionYear": null,
+      "tuitionSource": "https://www.vipusknik.kz/institutions/college/politekhnicheskiy-kolledzh",
+      "tuitionNoteKk": "Баға vipusknik.kz каталогынан алынды (көптеген мамандықтар үшін); беттте жыл көрсетілмеген — колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена из каталога vipusknik.kz (для большинства специальностей); год на странице не указан — уточните на сайте колледжа"
+    },
+    "auezov-university-college": {
+      "gisUrl": "https://2gis.kz/shymkent/search/%D0%9A%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6%20%D0%AE%D0%9A%D0%A3%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8%20%D0%9C.%20%D0%90%D1%83%D1%8D%D0%B7%D0%BE%D0%B2%D0%B0",
+      "studyYearsKk": "Көптеген мамандықтар: 9-сыныптан кейін — 2 жыл 10 ай, 11-сыныптан кейін — 1 жыл 10 ай; педагогикалық мамандықтар — 3 жыл 10 ай және 2 жыл 10 ай",
+      "studyYearsRu": "Большинство специальностей: после 9 класса — 2 г. 10 мес., после 11 класса — 1 г. 10 мес.; педагогические — 3 г. 10 мес. и 2 г. 10 мес.",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": "Баға табылмады: колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена не найдена: уточните на сайте колледжа"
+    },
+    "shymkent-higher-medical-college": {
+      "gisUrl": "https://2gis.kz/shymkent/search/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B2%D1%8B%D1%81%D1%88%D0%B8%D0%B9%20%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6",
+      "studyYearsKk": "11-сыныптан кейін — көптеген мамандықтар үшін 2 жыл 10 ай (1 жыл 10 айлық бағдарламалар да бар)",
+      "studyYearsRu": "После 11 класса — 2 г. 10 мес. для большинства специальностей (есть программы на 1 г. 10 мес.)",
+      "tuitionMin": 405000,
+      "tuitionMax": 440000,
+      "tuitionYear": null,
+      "tuitionSource": "https://www.vipusknik.kz/institutions/college/shymkentskiy-meditsinskiy-kolledzh",
+      "tuitionNoteKk": "Баға vipusknik.kz каталогынан алынды (көптеген бағдарламалар үшін 405 000 ₸, мейіргер ісінің қолданбалы бакалавры үшін 440 000 ₸); беттте жыл көрсетілмеген — колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена из каталога vipusknik.kz (405 000 ₸ для большинства программ, 440 000 ₸ для прикладного бакалавра сестринского дела); год на странице не указан — уточните на сайте колледжа"
+    },
+    "kartu-innovative-technologies-college": {
+      "gisUrl": "https://2gis.kz/karaganda/search/%D0%9A%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6%20%D0%B8%D0%BD%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D1%85%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B9%20%D0%9A%D0%B0%D1%80%D0%A2%D0%A3",
+      "studyYearsKk": "Оқу мерзімі мамандыққа және қай сыныптан кейін түсетініңізге (9 немесе 11) байланысты",
+      "studyYearsRu": "Срок зависит от специальности и от того, после какого класса вы поступаете (9 или 11)",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": "Баға табылмады: колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена не найдена: уточните на сайте колледжа"
+    },
+    "pavlodar-oil-gas-college": {
+      "gisUrl": "https://2gis.kz/pavlodar/search/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B2%D1%8B%D1%81%D1%88%D0%B8%D0%B9%20%D0%BD%D0%B5%D1%84%D1%82%D0%B5%D0%B3%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6",
+      "studyYearsKk": "9-сыныптан кейін — 3 жыл 10 ай (каталогта көрсетілген мамандықтар үшін)",
+      "studyYearsRu": "После 9 класса — 3 г. 10 мес. (для перечисленных в каталоге специальностей)",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": "Баға табылмады: колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена не найдена: уточните на сайте колледжа"
+    },
+    "pavlodar-polytechnic-college": {
+      "gisUrl": "https://2gis.kz/pavlodar/search/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B2%D1%8B%D1%81%D1%88%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6",
+      "studyYearsKk": "Көптеген мамандықтар: 9-сыныптан кейін — 3 жыл 10 ай, 11-сыныптан кейін — 2 жыл 10 ай",
+      "studyYearsRu": "Большинство специальностей: после 9 класса — 3 г. 10 мес., после 11 класса — 2 г. 10 мес.",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": "Баға табылмады: колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена не найдена: уточните на сайте колледжа"
+    },
+    "turkestan-higher-medical-college": {
+      "gisUrl": "https://2gis.kz/turkestan/search/%D0%A2%D1%83%D1%80%D0%BA%D0%B5%D1%81%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B2%D1%8B%D1%81%D1%88%D0%B8%D0%B9%20%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6",
+      "studyYearsKk": "Мамандыққа байланысты: 9-сыныптан кейін — 3 жыл 10 ай, 11-сыныптан кейін — 2 жыл 10 ай (кейбір мамандықтар үшін)",
+      "studyYearsRu": "Зависит от специальности: на базе 9 класса — 3 г. 10 мес., на базе 11 класса — 2 г. 10 мес. (для части специальностей)",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": "Баға табылмады: колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена не найдена: уточните на сайте колледжа"
+    },
+    "aktobe-industrial-technologies-college": {
+      "gisUrl": "https://2gis.kz/aktobe/search/%D0%90%D0%BA%D1%82%D1%8E%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6%20%D0%BF%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B9",
+      "studyYearsKk": "Оқу мерзімі мамандыққа және қай сыныптан кейін түсетініңізге (9 немесе 11) байланысты",
+      "studyYearsRu": "Срок зависит от специальности и от того, после какого класса вы поступаете (9 или 11)",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": "Баға табылмады: колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена не найдена: уточните на сайте колледжа"
+    },
+    "oskemen-higher-polytechnic-college": {
+      "gisUrl": "https://2gis.kz/oskemen/search/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B2%D1%8B%D1%81%D1%88%D0%B8%D0%B9%20%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6",
+      "studyYearsKk": "Техникалық мамандықтар: 9-сыныптан кейін — 3 жыл 10 ай немесе 2 жыл 10 ай, 11-сыныптан кейін — 2 жыл 10 ай немесе 1 жыл 10 ай",
+      "studyYearsRu": "Технические специальности: после 9 класса — 3 г. 10 мес. или 2 г. 10 мес., после 11 класса — 2 г. 10 мес. или 1 г. 10 мес.",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": "Баға табылмады: колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена не найдена: уточните на сайте колледжа"
+    },
+    "atyrau-energy-construction-college": {
+      "gisUrl": "https://2gis.kz/atyrau/search/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6%20%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BA%D0%B8%20%D0%B8%20%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%B0",
+      "studyYearsKk": "Оқу мерзімі мамандыққа және қай сыныптан кейін түсетініңізге (9 немесе 11) байланысты",
+      "studyYearsRu": "Срок зависит от специальности и от того, после какого класса вы поступаете (9 или 11)",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": "Баға табылмады: колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена не найдена: уточните на сайте колледжа"
+    },
+    "kostanay-polytechnic-college": {
+      "gisUrl": "https://2gis.kz/kostanay/search/%D0%9A%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B2%D1%8B%D1%81%D1%88%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6",
+      "studyYearsKk": "Оқу мерзімі мамандыққа және қай сыныптан кейін түсетініңізге (9 немесе 11) байланысты",
+      "studyYearsRu": "Срок зависит от специальности и от того, после какого класса вы поступаете (9 или 11)",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": "Баға табылмады: колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена не найдена: уточните на сайте колледжа"
+    },
+    "taraz-polytechnic-college": {
+      "gisUrl": "https://2gis.kz/taraz/search/%D0%A2%D0%B0%D1%80%D0%B0%D0%B7%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6",
+      "studyYearsKk": "9-сыныптан кейін — 3 жыл 6 ай немесе 3 жыл 10 ай, 11-сыныптан кейін — 2 жыл 6 ай немесе 2 жыл 10 ай",
+      "studyYearsRu": "После 9 класса — 3 г. 6 мес. или 3 г. 10 мес., после 11 класса — 2 г. 6 мес. или 2 г. 10 мес.",
+      "tuitionMin": null,
+      "tuitionMax": null,
+      "tuitionYear": null,
+      "tuitionSource": null,
+      "tuitionNoteKk": "Баға табылмады: колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "Цена не найдена: уточните на сайте колледжа"
+    },
+    "taraz-gasyr-college": {
+      "gisUrl": "https://2gis.kz/taraz/search/%D0%9A%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6%20%D0%A2%D0%B0%D1%80%D0%B0%D0%B7-%D0%93%D0%B0%D1%81%D1%8B%D1%80",
+      "studyYearsKk": "9-сыныптан кейін — 2 жыл 10 айдан 3 жыл 10 айға дейін, 11-сыныптан кейін — 1 жыл 10 айдан 2 жыл 10 айға дейін (мамандыққа байланысты)",
+      "studyYearsRu": "После 9 класса — от 2 г. 10 мес. до 3 г. 10 мес., после 11 класса — от 1 г. 10 мес. до 2 г. 10 мес. (зависит от специальности)",
+      "tuitionMin": 100000,
+      "tuitionMax": 140000,
+      "tuitionYear": 2026,
+      "tuitionSource": "https://taraz-gasyr.kz/ru/",
+      "tuitionNoteKk": "Сайтта «жылына 100–140 мың ₸» деп көрсетілген; бет 2026 жылғы қабылдауға қатысты, бірақ бағаның жылы тікелей аталмаған — колледждің сайтынан нақтылаңыз",
+      "tuitionNoteRu": "На сайте указано «100–140 тыс. ₸ / год»; страница относится к приёму 2026 года, но год цены прямо не назван — уточните на сайте колледжа"
+    }
+  }
+}

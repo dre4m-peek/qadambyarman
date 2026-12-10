@@ -1,0 +1,341 @@
+{
+  "campaignYear": 2026,
+  "checkedOn": "2026-11-21",
+  "disclaimer": {
+    "ru": "Сроки приёмной кампании меняются каждый год. Здесь указаны даты кампании 2026 года; официальные даты на 2027 год пока не опубликованы. Перед планированием сверяйтесь с официальными источниками: gov.kz, testcenter.kz и сайты вузов.",
+    "kk": "Қабылдау науқанының мерзімдері жыл сайын өзгереді. Мұнда 2026 жылғы науқанның күндері көрсетілген; 2027 жылға арналған ресми мерзімдер әлі жарияланған жоқ. Жоспарлар алдында ресми дереккөздерден тексеріңіз: gov.kz, testcenter.kz және университеттердің сайттары.",
+    "en": "Admission dates change every year. The dates below are from the 2026 campaign; official dates for 2027 have not been published yet. Before you plan, check the official sources: gov.kz, testcenter.kz and the universities' own websites."
+  },
+  "items": [
+    {
+      "key": "ent-january-registration",
+      "titleRu": "Январское ЕНТ: приём заявлений",
+      "titleKk": "Қаңтардағы ҰБТ: өтінім қабылдау",
+      "titleEn": "January UNT (ЕНТ): registration",
+      "dateText": {
+        "ru": "22–30 декабря 2025",
+        "kk": "2025 жылғы 22–30 желтоқсан",
+        "en": "22–30 December 2025"
+      },
+      "start": "2025-12-22",
+      "end": "2025-12-30",
+      "noteRu": "Регистрация проходит в декабре перед кампанией 2026 года.",
+      "noteKk": "Тіркеу 2026 жылғы науқанның алдында желтоқсанда өтеді.",
+      "noteEn": "Registration takes place in December, ahead of the 2026 campaign.",
+      "sourceUrl": "https://www.gov.kz/memleket/entities/sci/press/news/details/1128329?lang=ru",
+      "sourceTitle": "Минобрнауки РК: 22 декабря стартует приём заявлений для участия в январском ЕНТ (18.12.2025)"
+    },
+    {
+      "key": "ent-january-test",
+      "titleRu": "Январское ЕНТ: тестирование",
+      "titleKk": "Қаңтардағы ҰБТ: тестілеу кезеңі",
+      "titleEn": "January UNT (ЕНТ): testing period",
+      "dateText": {
+        "ru": "10 января – 10 февраля 2026",
+        "kk": "2026 жылғы 10 қаңтар – 10 ақпан",
+        "en": "10 January – 10 February 2026"
+      },
+      "start": "2026-01-10",
+      "end": "2026-02-10",
+      "noteRu": null,
+      "noteKk": null,
+      "noteEn": null,
+      "sourceUrl": "https://www.gov.kz/memleket/entities/sci/press/news/details/1128329?lang=ru",
+      "sourceTitle": "Минобрнауки РК: 22 декабря стартует приём заявлений для участия в январском ЕНТ (18.12.2025)"
+    },
+    {
+      "key": "ent-march-registration",
+      "titleRu": "Мартовское ЕНТ: приём заявлений",
+      "titleKk": "Наурыздағы ҰБТ: өтінім қабылдау",
+      "titleEn": "March UNT (ЕНТ): registration",
+      "dateText": {
+        "ru": "15–25 февраля 2026",
+        "kk": "2026 жылғы 15–25 ақпан",
+        "en": "15–25 February 2026"
+      },
+      "start": "2026-02-15",
+      "end": "2026-02-25",
+      "noteRu": null,
+      "noteKk": null,
+      "noteEn": null,
+      "sourceUrl": "https://www.gov.kz/memleket/entities/sci/press/news/details/1161835?lang=ru",
+      "sourceTitle": "Минобрнауки РК: 15 февраля стартует приём заявлений для участия в мартовском ЕНТ (14.02.2026)"
+    },
+    {
+      "key": "ent-march-test",
+      "titleRu": "Мартовское ЕНТ: тестирование",
+      "titleKk": "Наурыздағы ҰБТ: тестілеу кезеңі",
+      "titleEn": "March UNT (ЕНТ): testing period",
+      "dateText": {
+        "ru": "1 марта – 6 апреля 2026",
+        "kk": "2026 жылғы 1 наурыз – 6 сәуір",
+        "en": "1 March – 6 April 2026"
+      },
+      "start": "2026-03-01",
+      "end": "2026-04-06",
+      "noteRu": null,
+      "noteKk": null,
+      "noteEn": null,
+      "sourceUrl": "https://www.gov.kz/memleket/entities/sci/press/news/details/1161835?lang=ru",
+      "sourceTitle": "Минобрнауки РК: 15 февраля стартует приём заявлений для участия в мартовском ЕНТ (14.02.2026)"
+    },
+    {
+      "key": "ent-main-registration",
+      "titleRu": "Основное ЕНТ: приём заявлений",
+      "titleKk": "Негізгі ҰБТ: өтінім қабылдау",
+      "titleEn": "Main UNT (ЕНТ): registration",
+      "dateText": {
+        "ru": "11–25 апреля 2026",
+        "kk": "2026 жылғы 11–25 сәуір",
+        "en": "11–25 April 2026"
+      },
+      "start": "2026-04-11",
+      "end": "2026-04-25",
+      "noteRu": "Сообщение Informburo со ссылкой на Минобрнауки; страницу самого министерства открыть не удалось.",
+      "noteKk": "Informburo хабарламасы, Ғылым және жоғары білім министрлігіне сілтеме жасалған; министрліктің өз бетін ашу мүмкін болмады.",
+      "noteEn": "Report by Informburo citing the Ministry; the Ministry's own page could not be opened.",
+      "sourceUrl": "https://informburo.kz/novosti/priem-zaiavlenii-na-osnovnoe-ent-nacnetsia-11-aprelia-v-kazaxstane",
+      "sourceTitle": "Informburo: Приём заявлений на основное ЕНТ начнётся 11 апреля (09.04.2026)"
+    },
+    {
+      "key": "ent-main-test",
+      "titleRu": "Основное ЕНТ: тестирование",
+      "titleKk": "Негізгі ҰБТ: тестілеу кезеңі",
+      "titleEn": "Main UNT (ЕНТ): testing period",
+      "dateText": {
+        "ru": "10 мая – 10 июля 2026",
+        "kk": "2026 жылғы 10 мамыр – 10 шілде",
+        "en": "10 May – 10 July 2026"
+      },
+      "start": "2026-05-10",
+      "end": "2026-07-10",
+      "noteRu": "По итогам основного ЕНТ можно участвовать в конкурсе на государственный грант.",
+      "noteKk": "Негізгі ҰБТ қорытындысы бойынша мемлекеттік грантқа конкурсқа қатысуға болады.",
+      "noteEn": "Results of the main UNT can be used in the state grant competition.",
+      "sourceUrl": "https://www.gov.kz/memleket/entities/sci/press/news/details/1209963?lang=ru",
+      "sourceTitle": "Минобрнауки РК: Завершён приём заявлений на основное ЕНТ-2026 (27.04.2026)"
+    },
+    {
+      "key": "ent-august-registration",
+      "titleRu": "Августовское ЕНТ: приём заявлений",
+      "titleKk": "Тамыздағы ҰБТ: өтінім қабылдау",
+      "titleEn": "August UNT (ЕНТ): registration",
+      "dateText": {
+        "ru": "25 июля – 5 августа 2026",
+        "kk": "2026 жылғы 25 шілде – 5 тамыз",
+        "en": "25 July – 5 August 2026"
+      },
+      "start": "2026-07-25",
+      "end": "2026-08-05",
+      "noteRu": "Сообщение Nur.kz со ссылкой на Минобрнауки (22.07.2026).",
+      "noteKk": "Nur.kz хабарламасы, Ғылым және жоғары білім министрлігіне сілтеме жасалған (22.07.2026).",
+      "noteEn": "Report by Nur.kz citing the Ministry (22 July 2026).",
+      "sourceUrl": "https://www.nur.kz/society/2402816-avgustovskoe-ent-kogda-nachnetsya-priem-zayavleniy-i-kto-smozhet-uchastvovat/",
+      "sourceTitle": "Nur.kz: Августовское ЕНТ: когда начнётся приём заявлений и кто сможет участвовать (22.07.2026)"
+    },
+    {
+      "key": "ent-august-test",
+      "titleRu": "Августовское ЕНТ: тестирование",
+      "titleKk": "Тамыздағы ҰБТ: тестілеу кезеңі",
+      "titleEn": "August UNT (ЕНТ): testing period",
+      "dateText": {
+        "ru": "с 10 августа 2026",
+        "kk": "2026 жылғы 10 тамыздан бастап",
+        "en": "From 10 August 2026"
+      },
+      "start": "2026-08-10",
+      "end": null,
+      "noteRu": "Последний день в источниках указан по-разному (14 или 15 августа), поэтому дата окончания не указана; уточняйте на официальных страницах.",
+      "noteKk": "Соңғы күні дереккөздерде әртүрлі көрсетілген (14 немесе 15 тамыз), сондықтан аяқталу күні жазылмады; ресми беттерден нақтылаңыз.",
+      "noteEn": "Sources give different last days (14 or 15 August), so the end date is left out; confirm on the official pages.",
+      "sourceUrl": "https://www.nur.kz/society/2402816-avgustovskoe-ent-kogda-nachnetsya-priem-zayavleniy-i-kto-smozhet-uchastvovat/",
+      "sourceTitle": "Nur.kz: Августовское ЕНТ: когда начнётся приём заявлений и кто сможет участвовать (22.07.2026)"
+    },
+    {
+      "key": "ent-appeals",
+      "titleRu": "ЕНТ: апелляция",
+      "titleKk": "ҰБТ: апелляция",
+      "titleEn": "UNT (ЕНТ): appeals",
+      "dateText": {
+        "ru": "В течение 30 минут после окончания тестирования",
+        "kk": "Тестілеу аяқталғаннан кейін 30 минут ішінде",
+        "en": "Within 30 minutes after the test ends"
+      },
+      "start": null,
+      "end": null,
+      "noteRu": "Сертификат выдаётся после решения Республиканской апелляционной комиссии (при отзыве апелляции — в течение одного рабочего дня). Видеозаписи основного ЕНТ-2026 анализировались до 31 октября.",
+      "noteKk": "Сертификат Республикалық апелляциялық комиссия шешім қабылдағаннан кейін беріледі (апелляция қайтарып алынса — бір жұмыс күні ішінде). 2026 жылғы негізгі ҰБТ бейнежазбалары 31 қазанға дейін талданды.",
+      "noteEn": "The certificate is issued after the Republican Appeals Commission decides (within one working day if the appeal is withdrawn). Video recordings of the 2026 main UNT were analysed until 31 October.",
+      "sourceUrl": "https://www.zakon.kz/obshestvo/6516102-podrobnosti-o-ent2026-rasskazali-v-minnauki.html",
+      "sourceTitle": "Zakon.kz: Подробности о ЕНТ-2026 рассказали в Миннауки (28.04.2026)"
+    },
+    {
+      "key": "ent-subjects",
+      "titleRu": "ЕНТ: сколько предметов",
+      "titleKk": "ҰБТ: пәндер саны",
+      "titleEn": "UNT (ЕНТ): number of subjects",
+      "dateText": {
+        "ru": "5 предметов: 3 обязательных и 2 профильных",
+        "kk": "5 пән: 3 міндетті және 2 бейіндік",
+        "en": "5 subjects: 3 mandatory and 2 profile subjects"
+      },
+      "start": null,
+      "end": null,
+      "noteRu": "Обязательные предметы: история Казахстана, читательская грамотность, математическая грамотность. Максимальный балл — 140. Пороговые баллы зависят от типа вуза и направления, их смотрите в Типовых правилах приёма.",
+      "noteKk": "Міндетті пәндер: Қазақстан тарихы, оқу сауаттылығы, математикалық сауаттылық. Ең жоғары балл — 140. Шекті балдар жоғары оқу орнының түріне және бағытқа байланысты, оларды Үлгілік қабылдау қағидаларынан қараңыз.",
+      "noteEn": "Mandatory subjects: History of Kazakhstan, reading literacy and mathematical literacy. The maximum score is 140. Minimum scores depend on the type of university and the field, so check the Model Admission Rules.",
+      "sourceUrl": "https://www.zakon.kz/obshestvo/6516102-podrobnosti-o-ent2026-rasskazali-v-minnauki.html",
+      "sourceTitle": "Zakon.kz: Подробности о ЕНТ-2026 рассказали в Миннауки (28.04.2026)"
+    },
+    {
+      "key": "documents-submission",
+      "titleRu": "Приём документов в вузы",
+      "titleKk": "Жоғары оқу орындарына құжат қабылдау",
+      "titleEn": "Document submission to universities",
+      "dateText": {
+        "ru": "20 июня – 25 августа 2026",
+        "kk": "2026 жылғы 20 маусым – 25 тамыз",
+        "en": "20 June – 25 August 2026"
+      },
+      "start": "2026-06-20",
+      "end": "2026-08-25",
+      "noteRu": "Приёмные комиссии вузов начинают работу 20 июня.",
+      "noteKk": "Жоғары оқу орындарының қабылдау комиссиялары 20 маусымнан бастап жұмысын бастайды.",
+      "noteEn": "University admissions committees start work on 20 June.",
+      "sourceUrl": "https://www.gov.kz/memleket/entities/sci/press/news/details/1243733?lang=ru",
+      "sourceTitle": "Минобрнауки РК: 20 июня в вузах Казахстана начинается приём документов от абитуриентов (19.06.2026)"
+    },
+    {
+      "key": "creative-exams-applications",
+      "titleRu": "Творческие экзамены: приём заявлений",
+      "titleKk": "Шығармашылық емтихандар: өтінім қабылдау",
+      "titleEn": "Creative exams: applications",
+      "dateText": {
+        "ru": "20 июня – 10 августа",
+        "kk": "20 маусым – 10 тамыз",
+        "en": "20 June – 10 August"
+      },
+      "start": "2026-06-20",
+      "end": "2026-08-10",
+      "noteRu": "Сроки по Типовым правилам приёма (приказ от 8 июля 2025 г.). В вузах сферы культуры сроки другие: на места по гранту — 20 июня – 6 июля, на платные места — 12–19 августа. Тем, кто идёт на конкурс грантов, творческий экзамен нужно сдать заранее — уточняйте у приёмной комиссии.",
+      "noteKk": "Мерзімдер Үлгілік қабылдау қағидаларына сәйкес (2025 жылғы 8 шілдедегі бұйрық). Мәдениет саласындағы жоғары оқу орындарында мерзімдер басқа: грант орындарына — 20 маусым – 6 шілде, ақылы орындарға — 12–19 тамыз. Грант конкурсына қатысатындар шығармашылық емтиханды ертерек тапсыруы керек — қабылдау комиссиясынан нақтылаңыз.",
+      "noteEn": "Dates follow the Model Admission Rules (order of 8 July 2025). Culture-sector universities use different dates: state-funded places 20 June – 6 July, paid places 12–19 August. If you plan to compete for a grant, the creative exam must be taken earlier, so ask the admissions committee.",
+      "sourceUrl": "https://www.inform.kz/ru/pravila-postupleniya-v-vuzi-obnovili-v-kazahstane-cf1b81",
+      "sourceTitle": "Kazinform: Правила поступления в вузы обновили в Казахстане"
+    },
+    {
+      "key": "creative-exams",
+      "titleRu": "Творческие экзамены: проведение",
+      "titleKk": "Шығармашылық емтихандар: өту кезеңі",
+      "titleEn": "Creative exams: exam period",
+      "dateText": {
+        "ru": "7 июля – 15 августа",
+        "kk": "7 шілде – 15 тамыз",
+        "en": "7 July – 15 August"
+      },
+      "start": "2026-07-07",
+      "end": "2026-08-15",
+      "noteRu": "Сроки по Типовым правилам приёма (приказ от 8 июля 2025 г.). В вузах сферы культуры экзамены на места по гранту проходят 7–15 июля, на платные места — 20–23 августа.",
+      "noteKk": "Мерзімдер Үлгілік қабылдау қағидаларына сәйкес (2025 жылғы 8 шілдедегі бұйрық). Мәдениет саласындағы жоғары оқу орындарында грант орындарына емтихандар 7–15 шілдеде, ақылы орындарға 20–23 тамызда өтеді.",
+      "noteEn": "Dates follow the Model Admission Rules (order of 8 July 2025). In culture-sector universities the exams for state-funded places run 7–15 July and for paid places 20–23 August.",
+      "sourceUrl": "https://www.inform.kz/ru/pravila-postupleniya-v-vuzi-obnovili-v-kazahstane-cf1b81",
+      "sourceTitle": "Kazinform: Правила поступления в вузы обновили в Казахстане"
+    },
+    {
+      "key": "grant-applications",
+      "titleRu": "Конкурс на государственный грант: приём заявлений",
+      "titleKk": "Мемлекеттік грантқа конкурс: өтінім қабылдау",
+      "titleEn": "State grant competition: applications",
+      "dateText": {
+        "ru": "13–20 июля 2026",
+        "kk": "2026 жылғы 13–20 шілде",
+        "en": "13–20 July 2026"
+      },
+      "start": "2026-07-13",
+      "end": "2026-07-20",
+      "noteRu": null,
+      "noteKk": null,
+      "noteEn": null,
+      "sourceUrl": "https://www.gov.kz/memleket/entities/sci/press/news/details/1243733?lang=ru",
+      "sourceTitle": "Минобрнауки РК: 20 июня в вузах Казахстана начинается приём документов от абитуриентов (19.06.2026)"
+    },
+    {
+      "key": "grant-results",
+      "titleRu": "Список обладателей грантов",
+      "titleKk": "Грант иегерлерінің тізімі",
+      "titleEn": "List of grant winners",
+      "dateText": {
+        "ru": "до 10 августа 2026",
+        "kk": "2026 жылғы 10 тамызға дейін",
+        "en": "By 10 August 2026"
+      },
+      "start": null,
+      "end": "2026-08-10",
+      "noteRu": "В 2026 году список был опубликован 7 августа (по сообщению Zakon.kz со ссылкой на Минобрнауки).",
+      "noteKk": "2026 жылы тізім 7 тамызда жарияланды (Zakon.kz хабарламасы бойынша, министрлікке сілтеме жасалған).",
+      "noteEn": "In 2026 the list was published on 7 August (Zakon.kz, citing the Ministry).",
+      "sourceUrl": "https://www.gov.kz/memleket/entities/sci/press/news/details/1243733?lang=ru",
+      "sourceTitle": "Минобрнауки РК: 20 июня в вузах Казахстана начинается приём документов от абитуриентов (19.06.2026)"
+    },
+    {
+      "key": "enrollment",
+      "titleRu": "Зачисление в вузы",
+      "titleKk": "Жоғары оқу орындарына оқуға қабылдау",
+      "titleEn": "Enrollment at universities",
+      "dateText": {
+        "ru": "до 25 августа 2026 включительно",
+        "kk": "2026 жылғы 25 тамызға дейін (қоса алғанда)",
+        "en": "Until 25 August 2026 inclusive"
+      },
+      "start": null,
+      "end": "2026-08-25",
+      "noteRu": "Сообщение Zakon.kz от 7 августа 2026 г. со ссылкой на Минобрнауки.",
+      "noteKk": "Zakon.kz хабарламасы, 2026 жылғы 7 тамыз, министрлікке сілтеме жасалған.",
+      "noteEn": "Report by Zakon.kz of 7 August 2026, citing the Ministry.",
+      "sourceUrl": "https://www.zakon.kz/obshestvo/6527332-stali-izvestny-imena-obladateley-obrazovatelnykh-grantov-v-kazakhstane.html",
+      "sourceTitle": "Zakon.kz: Стали известны имена обладателей образовательных грантов в Казахстане (07.08.2026)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Минобрнауки РК: 20 июня в вузах Казахстана начинается приём документов от абитуриентов (19.06.2026)",
+      "url": "https://www.gov.kz/memleket/entities/sci/press/news/details/1243733?lang=ru"
+    },
+    {
+      "title": "Минобрнауки РК: 22 декабря стартует приём заявлений для участия в январском ЕНТ (18.12.2025)",
+      "url": "https://www.gov.kz/memleket/entities/sci/press/news/details/1128329?lang=ru"
+    },
+    {
+      "title": "Минобрнауки РК: 15 февраля стартует приём заявлений для участия в мартовском ЕНТ (14.02.2026)",
+      "url": "https://www.gov.kz/memleket/entities/sci/press/news/details/1161835?lang=ru"
+    },
+    {
+      "title": "Минобрнауки РК: Завершён приём заявлений на основное ЕНТ-2026 (27.04.2026)",
+      "url": "https://www.gov.kz/memleket/entities/sci/press/news/details/1209963?lang=ru"
+    },
+    {
+      "title": "Informburo: Приём заявлений на основное ЕНТ начнётся 11 апреля (09.04.2026)",
+      "url": "https://informburo.kz/novosti/priem-zaiavlenii-na-osnovnoe-ent-nacnetsia-11-aprelia-v-kazaxstane"
+    },
+    {
+      "title": "Nur.kz: Августовское ЕНТ: когда начнётся приём заявлений и кто сможет участвовать (22.07.2026)",
+      "url": "https://www.nur.kz/society/2402816-avgustovskoe-ent-kogda-nachnetsya-priem-zayavleniy-i-kto-smozhet-uchastvovat/"
+    },
+    {
+      "title": "Zakon.kz: Подробности о ЕНТ-2026 рассказали в Миннауки (28.04.2026)",
+      "url": "https://www.zakon.kz/obshestvo/6516102-podrobnosti-o-ent2026-rasskazali-v-minnauki.html"
+    },
+    {
+      "title": "Zakon.kz: Стали известны имена обладателей образовательных грантов в Казахстане (07.08.2026)",
+      "url": "https://www.zakon.kz/obshestvo/6527332-stali-izvestny-imena-obladateley-obrazovatelnykh-grantov-v-kazakhstane.html"
+    },
+    {
+      "title": "Kazinform: Правила поступления в вузы обновили в Казахстане (Типовые правила, приказ от 8 июля 2025 г.)",
+      "url": "https://www.inform.kz/ru/pravila-postupleniya-v-vuzi-obnovili-v-kazahstane-cf1b81"
+    },
+    {
+      "title": "Postupi.kz: В Казахстане утвердили сроки зачисления в вузы на 2026 год (04.06.2026), подтверждает сроки творческих экзаменов",
+      "url": "https://postupi.kz/news/abiturientu/v-kazakhstane-utverdili-sroki-zachisleniya-v-vuzy-na-2026-god"
+    }
+  ]
+}

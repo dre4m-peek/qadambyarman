@@ -1,0 +1,135 @@
+{
+  "checkedOn": "2026-11-25",
+  "items": [
+    {
+      "id": "gos-grant",
+      "type": "STATE",
+      "nameRu": "Государственный образовательный грант (по ЕНТ)",
+      "nameEn": "State educational grant (via UNT)",
+      "forWhomRu": "Выпускники школ, которые сдали ЕНТ и подали заявку на грант. Есть квоты для выпускников сельских школ, социально уязвимых групп и других категорий по закону.",
+      "coversRu": "Бесплатное обучение в вузе. На 2026–2027 год государство выделило 89 457 грантов, из них 75 371 для бакалавриата.",
+      "howRu": "Сдаёшь ЕНТ, потом подаёшь заявку и выбираешь программы и вузы по порядку важности. Конкурс идёт отдельно по группам программ; список обладателей грантов Минобрнауки традиционно публикует до 10 августа.",
+      "levels": [
+        "BACHELOR"
+      ],
+      "url": "https://egov.kz/cms/ru/news/educational_grants",
+      "sourceUrl": "https://univision.kz/granty/granty-2026/1245-gosudarstvennye-obrazovatelnye-granty-2026.html"
+    },
+    {
+      "id": "kolledzh-goszakaz",
+      "type": "STATE",
+      "nameRu": "Бесплатное обучение в колледже (госзаказ)",
+      "nameEn": "Free college education (state order)",
+      "forWhomRu": "Выпускники 9 и 11 классов. Есть квоты для сельских выпускников, детей-сирот, людей с инвалидностью и других категорий по закону.",
+      "coversRu": "Бесплатное место в колледже за счёт государства. На 2026/27 учебный год выделено 140 000 мест, в основном на технические специальности.",
+      "howRu": "Документы подают онлайн через eGov.kz или в самом колледже: можно выбрать до 4 специальностей в 4 колледжах. В 2026 году приём начался 25 июня; отбор идёт по среднему баллу аттестата, на рабочие специальности по собеседованию.",
+      "levels": [
+        "COLLEGE"
+      ],
+      "url": "https://www.gov.kz/situations/752/intro?lang=ru",
+      "sourceUrl": "https://24.kz/ru/news/obrazovanie-i-nauka/777866-kak-besplatno-postupit-v-kolledzh-kazakhstana-v-2026-godu"
+    },
+    {
+      "id": "altyn-belgi",
+      "type": "STATE",
+      "nameRu": "Знак «Алтын белгі»: преимущество при поступлении",
+      "nameEn": "Altyn Belgi award: admission advantage",
+      "forWhomRu": "Выпускники школ, получившие знак «Алтын белгі» и аттестат особого образца.",
+      "coversRu": "Баллы ЕНТ знак не повышает. Если у абитуриентов равные баллы на одно грантовое место, у обладателя знака преимущественное право; некоторые вузы дают свои скидки или гранты.",
+      "howRu": "Заявка на грант подаётся как обычно, по общим правилам и баллам ЕНТ. Условия вузовских скидок и грантов смотри на сайте нужного вуза.",
+      "levels": [
+        "BACHELOR"
+      ],
+      "url": "https://postupi.kz/news/abiturientu/chto-takoe-altyn-belgi-chto-daet-pri-postuplenii-v-vuz",
+      "sourceUrl": "https://postupi.kz/news/abiturientu/chto-takoe-altyn-belgi-chto-daet-pri-postuplenii-v-vuz"
+    },
+    {
+      "id": "bolashak",
+      "type": "STATE",
+      "nameRu": "Международная стипендия «Болашак»",
+      "nameEn": "Bolashak International Scholarship",
+      "forWhomRu": "Кандидаты, прошедшие конкурсный отбор по своей категории. Бакалавриат с 2026 года только для победителей и призёров международных предметных олимпиад и конкурсов научных проектов из утверждённого списка.",
+      "coversRu": "Оплата учёбы, авиабилеты, медицинская страховка, виза, учебные материалы и ежемесячная стипендия. В 2026 году выделено 635 стипендий, из них 20 на бакалавриат и 400 на магистратуру.",
+      "howRu": "Заявку подают через egov.kz, затем идёт конкурсный отбор. В 2026 году приём заявок шёл с 16 марта по 16 октября; требования смотри на bolashak.gov.kz.",
+      "levels": [
+        "BACHELOR",
+        "MASTER"
+      ],
+      "url": "https://bolashak.gov.kz",
+      "sourceUrl": "https://www.gov.kz/memleket/entities/sci/press/news/details/1182110?lang=ru"
+    },
+    {
+      "id": "gos-stipendiya",
+      "type": "STATE",
+      "nameRu": "Государственная академическая стипендия",
+      "nameEn": "State academic scholarship",
+      "forWhomRu": "Студенты, которые учатся на государственном гранте. Стипендия назначается по результатам экзаменационной сессии.",
+      "coversRu": "Денежная выплата студенту. По данным за 2025 год: бакалавриат 52 372 тенге, педагогические и медицинские программы 84 000 тенге, магистратура 117 098 тенге, докторантура 262 500 тенге.",
+      "howRu": "Назначается студентам на гранте по итогам экзаменационной сессии. Отличники получают повышенную стипендию, её размер уточняй в своём вузе.",
+      "levels": [
+        "COLLEGE",
+        "BACHELOR",
+        "MASTER"
+      ],
+      "url": "https://digitalbusiness.kz/2025-11-13/uznali-kakie-stipendii-poluchayut-studenti-v-universitetah-kazahstana/",
+      "sourceUrl": "https://digitalbusiness.kz/2025-11-13/uznali-kakie-stipendii-poluchayut-studenti-v-universitetah-kazahstana/"
+    },
+    {
+      "id": "nu-grants",
+      "type": "UNIVERSITY",
+      "nameRu": "Назарбаев Университет: гранты и стипендии",
+      "nameEn": "Nazarbayev University grants and scholarships",
+      "forWhomRu": "Поступающие в бакалавриат из Казахстана; гранты и стипендии распределяет приёмная комиссия по конкурсу. Стипендия «Ыбырай Алтынсарин» нужна социально уязвимым абитуриентам, которые рекомендованы к зачислению, но не получили грант.",
+      "coversRu": "Государственный грант покрывает полную оплату обучения на большинстве программ, стипендию, базовую медстраховку и компенсацию проезда. Стипендия «Ыбырай Алтынсарин» покрывает только оплату обучения.",
+      "howRu": "Шаги подачи на странице не описаны. По частичным стипендиям (от 50% до 100% оплаты) обращайся в бухгалтерию (Bursar's Office) университета.",
+      "levels": [
+        "BACHELOR"
+      ],
+      "url": "https://old.nu.edu.kz/admissions/scholarships",
+      "sourceUrl": "https://old.nu.edu.kz/admissions/scholarships"
+    },
+    {
+      "id": "serpin",
+      "type": "STATE",
+      "nameRu": "Программа «Серпін» («Мәңгілік ел жастары – индустрияға!»)",
+      "nameEn": "Serpin programme",
+      "forWhomRu": "Молодёжь южных регионов, где много рабочих рук. Нужно набрать пороговый балл ЕНТ, высокие баллы не требуются.",
+      "coversRu": "Обучение за счёт государства, стипендия, оплата проезда и приоритетное место в общежитии.",
+      "howRu": "Учёба проходит в вузах и колледжах севера и востока страны. После выпуска грант отрабатывают в регионе, где учились: с 2021 года срок 2 года вместо 3.",
+      "levels": [
+        "COLLEGE",
+        "BACHELOR"
+      ],
+      "url": "https://www.gov.kz/memleket/entities/sci/press/news/details/810533?lang=ru",
+      "sourceUrl": "https://www.inform.kz/ru/kazahogovoryashey-molodezhi-stalo-bolshe-itogi-serpn-za-10-let-b3ebda"
+    },
+    {
+      "id": "chevening",
+      "type": "INTERNATIONAL",
+      "nameRu": "Стипендия Chevening (Великобритания)",
+      "nameEn": "Chevening Scholarship",
+      "forWhomRu": "Желающие учиться на одногодичной магистерской программе в Великобритании. Точные требования к кандидатам смотри на сайте Chevening.",
+      "coversRu": "Международная программа стипендий правительства Великобритании. Что именно она оплачивает, на странице для Казахстана не указано.",
+      "howRu": "Приём заявок на 2027–2028 год уже закрыт; даты следующего набора смотри на сайте Chevening.",
+      "levels": [
+        "MASTER"
+      ],
+      "url": "https://www.chevening.org/scholarship/kazakhstan/",
+      "sourceUrl": "https://www.chevening.org/scholarship/kazakhstan/"
+    },
+    {
+      "id": "kbtu-grants",
+      "type": "UNIVERSITY",
+      "nameRu": "КБТУ: государственные и KAZENERGY гранты",
+      "nameEn": "KBTU grants (state and KAZENERGY)",
+      "forWhomRu": "Абитуриенты бакалавриата КБТУ: участвуют в конкурсе государственных грантов или, если идут на платное, в конкурсе грантов KAZENERGY.",
+      "coversRu": "Грант на обучение. Размер и условия на странице приёма не указаны.",
+      "howRu": "На странице приёма указано: итоги конкурса госгрантов до 10 августа, документы на грант KAZENERGY подают с 20 июля по 31 августа. Проверь даты на этот год на сайте КБТУ.",
+      "levels": [
+        "BACHELOR"
+      ],
+      "url": "https://kbtu.edu.kz/en/kbtu-admission-undergraduate",
+      "sourceUrl": "https://kbtu.edu.kz/en/kbtu-admission-undergraduate"
+    }
+  ]
+}
